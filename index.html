@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tecno Lestari | Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="glow-overlay"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">Tecno<span>Lestari</span></div>
+        <div class="nav-menu">
+          <a href="#" class="nav-link active" onclick="showPage('home', this)"
+            >Home</a
+          >
+          <a href="#" class="nav-link" onclick="showPage('projects', this)"
+            >Projects</a
+          >
+          <a href="#" class="nav-link" onclick="showPage('monitoring', this)"
+            >Monitoring</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <div class="container">
+      <!-- Section 1: Home -->
+      <section id="page-home" class="page active">
+        <header class="hero-section">
+          <div class="brand-badge">OFFICIAL DASHBOARD</div>
+          <h1 class="brand-title">Tecno Lestari</h1>
+          <p class="brand-description">
+            Sebuah inisiatif teknologi yang berfokus pada pengembangan solusi
+            integrasi Internet of Things (IoT) untuk optimalisasi manajemen
+            sumber daya. Kami berkomitmen menciptakan sistem automasi yang
+            presisi guna mendukung efisiensi operasional dan keberlanjutan
+            ekosistem digital di masa depan.
+          </p>
+        </header>
+      </section>
+
+      <!-- Section 2: Projects -->
+      <section id="page-projects" class="page">
+        <h2 class="sub-title">Development Projects</h2>
+        <div class="project-list">
+          <div class="project-card">
+            <div class="project-id">01</div>
+            <div class="project-content">
+              <h3>Smart Automated Water Valve</h3>
+              <p>
+                An intelligent system designed to control water flow
+                automatically using sensory logic to reduce water waste.
+              </p>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-id">02</div>
+            <div class="project-content">
+              <h3>Real-time Web Monitoring System</h3>
+              <p>
+                A web-based interface integrated with ESP32 and ultrasonic
+                sensors to provide live data visualization of water levels.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Monitoring -->
+      <section id="page-monitoring" class="page">
+        <main class="monitoring-wrapper">
+          <div class="glass-card">
+            <div class="card-header">
+              <div id="connection-status" class="live-indicator">
+                <span class="dot"></span> <span>MENGHUBUNGKAN...</span>
+              </div>
+              <div class="chip">IoT CENTER</div>
+            </div>
+
+            <div class="visual-center">
+              <div class="tank-outer">
+                <div class="tank-inner">
+                  <div id="wave-effect" class="wave"></div>
+                  <div id="water-level" class="water-fill"></div>
+                </div>
+              </div>
+              <div class="data-text" style="text-align: center">
+                <h2 id="percentage-display">0%</h2>
+                <!-- Status Air Real-time -->
+                <div id="water-status" class="status-badge">MEMUAT DATA...</div>
+              </div>
+            </div>
+
+            <!-- Tambahan Control Panel untuk Tombol Manual/Auto dan On/Off -->
+            <div class="control-panel">
+              <div class="control-group">
+                <label>SISTEM MODE</label>
+                <button id="btn-mode" onclick="toggleMode()">
+                  MENGAMBIL DATA...
+                </button>
+              </div>
+              <div id="manual-area" class="control-group">
+                <label>KONTROL KERAN</label>
+                <button id="btn-pump" onclick="togglePump()">
+                  MENGAMBIL DATA...
+                </button>
+              </div>
+            </div>
+          </div>
+        </main>
+      </section>
+
+      <footer>
+        <p class="copyright">© 2026 | Tecno Lestari</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
