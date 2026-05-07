@@ -2,7 +2,7 @@ const AUTH_TOKEN = "foJ_M3GQPdWrbfA82tNZkUNwWmtLgDf0";
 const BASE_URL = "https://blynk.cloud/external/api/";
 
 // --- KONFIGURASI WADAH TECNO LESTARI ---
-const TINGGI_WADAH_MAKS = 17; // Tinggi wadah dalam cm
+const TINGGI_WADAH_MAKS = 14; // Tinggi wadah dalam cm
 
 let currentMode = 1; // 1: Auto, 0: Manual
 let currentPump = 0; // 1: On, 0: Off
